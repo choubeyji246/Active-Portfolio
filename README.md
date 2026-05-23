@@ -87,6 +87,47 @@ To make the contact form actually send emails to your inbox:
 
 ---
 
+## 🌐 Deploy to Netlify
+
+This repo is now ready for Netlify deployment.
+
+1. Install the Netlify CLI if needed:
+   ```bash
+   npm install -g netlify-cli
+   ```
+   Or install it locally for this repo:
+   ```bash
+   npm install --save-dev netlify-cli
+   ```
+2. Log in to Netlify:
+   ```bash
+   netlify login
+   ```
+   If `netlify` is still not found, use the local package runner:
+   ```bash
+   npx netlify login
+   ```
+3. Deploy the site from the project root:
+   ```bash
+   netlify deploy --build
+   ```
+   Or with local install:
+   ```bash
+   npx netlify deploy --build
+   ```
+4. For production deployment:
+   ```bash
+   netlify deploy --prod --build
+   ```
+   Or with local install:
+   ```bash
+   npx netlify deploy --prod --build
+   ```
+
+Netlify will use `netlify.toml` and publish the generated `dist/` folder.
+
+---
+
 ## 🌐 Deploy to Vercel (Free)
 
 1. Push your project to GitHub

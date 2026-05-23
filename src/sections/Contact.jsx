@@ -7,8 +7,8 @@ const EMAILJS_PUBLIC_KEY  = import.meta.env.VITE_EMAILJS_PUBLIC_KEY || 'YOUR_PUB
 
 const socials = [
   { icon: '📧', label: 'ankitchoubey048@gmail.com',  href: 'mailto:ankitchoubey048@gmail.com' },
-  { icon: '💼', label: 'linkedin.com/in/ankitchoubey', href: 'https://linkedin.com/in/ankitchoubey' },
-  { icon: '🐙', label: 'github.com/ankitchoubey',     href: 'https://github.com/ankitchoubey' },
+  { icon: '💼', label: 'linkedin.com/in/ankit-choubey-694104208', href: 'https://www.linkedin.com/in/ankit-choubey-694104208/' },
+  { icon: '🐙', label: 'github.com/choubeyji246',     href: 'https://github.com/choubeyji246' },
   { icon: '📱', label: '+91 6371334398',               href: 'tel:+916371334398' },
 ]
 
