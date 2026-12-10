@@ -35,7 +35,7 @@ function ProjectCard({ project: p, delay }) {
       display: 'flex', flexDirection: 'column',
     }}
       onMouseEnter={e => {
-        e.currentTarget.style.borderColor = 'rgba(215,255,63,0.35)'
+        e.currentTarget.style.borderColor = 'rgba(255,255,255,0.34)'
         e.currentTarget.style.boxShadow = '0 24px 48px rgba(0,0,0,0.45)'
       }}
       onMouseLeave={e => {
@@ -51,12 +51,12 @@ function ProjectCard({ project: p, delay }) {
         {p.featured && (
           <div style={{
             position: 'absolute', top: 12, right: 12,
-            background: 'rgba(215,255,63,0.1)', border: '1px solid rgba(215,255,63,0.3)',
+            background: 'rgba(255,255,255,0.09)', border: '1px solid rgba(255,255,255,0.24)',
             padding: '0.2rem 0.6rem', borderRadius: 50,
             fontFamily: 'DM Mono, monospace', fontSize: '0.65rem', color: 'var(--cyan)',
           }}>Featured</div>
         )}
-        <span style={{ fontSize: '3.5rem', filter: 'drop-shadow(0 0 20px rgba(215,255,63,0.16))' }}>{p.icon}</span>
+        <span style={{ fontSize: '3.5rem', filter: 'drop-shadow(0 0 20px rgba(255,255,255,0.12))' }}>{p.icon}</span>
       </div>
 
       {/* Body */}
@@ -72,7 +72,7 @@ function ProjectCard({ project: p, delay }) {
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem', marginBottom: '1.2rem' }}>
           {p.tags.map(t => (
             <span key={t} style={{
-              background: 'rgba(215,255,63,0.045)', border: '1px solid rgba(215,255,63,0.13)',
+              background: 'rgba(255,255,255,0.045)', border: '1px solid rgba(255,255,255,0.12)',
               padding: '0.2rem 0.6rem', borderRadius: 4,
               fontFamily: 'DM Mono, monospace', fontSize: '0.67rem', color: 'var(--muted)',
             }}>{t}</span>

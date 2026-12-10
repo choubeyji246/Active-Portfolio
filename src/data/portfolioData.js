@@ -67,7 +67,7 @@ export const projects = [
     desc: 'A multilingual dental-clinic assistant that answers patient questions from clinic documents and supports appointment booking, lead capture, and human handoff.',
     tags: ['FastAPI', 'OpenAI', 'LangChain', 'RAG', 'FAISS', 'RabbitMQ'],
     icon: '🤖',
-    gradient: 'linear-gradient(135deg, #272516 0%, #14130e 100%)',
+    gradient: 'linear-gradient(135deg, #171717 0%, #050505 100%)',
     featured: true,
   },
   {
@@ -75,7 +75,7 @@ export const projects = [
     desc: 'An invoice processing platform that extracts and validates vendor, tax, line-item, and total data from PDFs and images, with a review dashboard and spreadsheet export.',
     tags: ['Python', 'FastAPI', 'OpenAI', 'AWS Lambda', 'S3', 'React'],
     icon: '📄',
-    gradient: 'linear-gradient(135deg, #20251b 0%, #12160f 100%)',
+    gradient: 'linear-gradient(135deg, #121212 0%, #030303 100%)',
     featured: true,
   },
   {
@@ -83,7 +83,7 @@ export const projects = [
     desc: 'AI-powered repository analysis with GitHub file ingestion, semantic search, RAG, and automated code review and maintainability scoring.',
     tags: ['React.js', 'Node.js', 'FastAPI', 'MongoDB', 'OpenAI', 'Redis'],
     icon: '🔎',
-    gradient: 'linear-gradient(135deg, #1d2323 0%, #101313 100%)',
+    gradient: 'linear-gradient(135deg, #1a1a1a 0%, #070707 100%)',
     live: 'https://13-201-119-37.sslip.io/',
     github: 'https://github.com/choubeyji246/Dev-Audit-AI',
   },
@@ -92,7 +92,7 @@ export const projects = [
     desc: 'A decoupled image-processing service using asynchronous workers so long-running tasks do not block API requests, with rate limiting and object storage.',
     tags: ['Node.js', 'RabbitMQ', 'Redis', 'Cloudflare R2', 'Workers'],
     icon: '⚙️',
-    gradient: 'linear-gradient(135deg, #241f18 0%, #15120f 100%)',
+    gradient: 'linear-gradient(135deg, #141414 0%, #040404 100%)',
   },
 ]
 

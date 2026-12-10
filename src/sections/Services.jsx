@@ -34,9 +34,9 @@ function ServiceCard({ service: s, delay }) {
       borderRadius: 14, padding: '1.5rem',
     }}
       onMouseEnter={e => {
-        e.currentTarget.style.borderColor = 'rgba(168,85,247,0.35)'
+        e.currentTarget.style.borderColor = 'rgba(255,255,255,0.28)'
         e.currentTarget.style.transform = 'translateY(-5px)'
-        e.currentTarget.style.boxShadow = '0 12px 30px rgba(168,85,247,0.07)'
+        e.currentTarget.style.boxShadow = '0 12px 30px rgba(255,255,255,0.05)'
       }}
       onMouseLeave={e => {
         e.currentTarget.style.borderColor = 'var(--border)'

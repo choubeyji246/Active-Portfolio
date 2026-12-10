@@ -21,25 +21,25 @@ export default function Hero() {
       <div style={{ position: 'absolute', inset: 0, zIndex: 0 }}>
         <div style={{
           position: 'absolute', width: 600, height: 600, borderRadius: '50%',
-          background: 'var(--cyan)', top: -150, left: -150,
-          filter: 'blur(100px)', opacity: 0.15,
+          background: 'var(--cyan)', top: -180, left: -160,
+          filter: 'blur(120px)', opacity: 0.19,
         }} />
         <div style={{
           position: 'absolute', width: 450, height: 450, borderRadius: '50%',
           background: 'var(--purple)', bottom: -80, right: -100,
-          filter: 'blur(100px)', opacity: 0.15,
+          filter: 'blur(120px)', opacity: 0.16,
         }} />
         <div style={{
           position: 'absolute', width: 350, height: 350, borderRadius: '50%',
           background: 'var(--blue)', top: '45%', left: '48%',
-          transform: 'translate(-50%,-50%)', filter: 'blur(80px)', opacity: 0.12,
+          transform: 'translate(-50%,-50%)', filter: 'blur(100px)', opacity: 0.12,
         }} />
         {/* Grid overlay */}
         <div style={{
           position: 'absolute', inset: 0,
           backgroundImage: `
-            linear-gradient(rgba(215,255,63,0.025) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(215,255,63,0.025) 1px, transparent 1px)
+            linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px)
           `,
           backgroundSize: '50px 50px',
         }} />
@@ -55,7 +55,7 @@ export default function Hero() {
           {/* Badge */}
           <div style={{
             display: 'inline-flex', alignItems: 'center', gap: '0.5rem',
-            background: 'rgba(215,255,63,0.06)', border: '1px solid rgba(215,255,63,0.2)',
+            background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.18)',
             padding: '0.35rem 0.9rem', borderRadius: 50,
             fontFamily: 'DM Mono, monospace', fontSize: '0.72rem',
             color: 'var(--cyan)', letterSpacing: '0.1em', marginBottom: '1.5rem',
@@ -170,7 +170,7 @@ export default function Hero() {
             {/* Inner frame */}
             <div style={{
               position: 'absolute', inset: 0, borderRadius: 4, overflow: 'hidden',
-              zIndex: 1, background: '#181a16',
+              zIndex: 1, background: '#0a0a0a',
             }}>
               <img
                 src={ankitPhoto}

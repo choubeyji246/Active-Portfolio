@@ -4,22 +4,22 @@
 
 :root {
   font-family: 'Manrope', sans-serif;
-  color: #f3f4ee;
-  background: #090a09;
+  color: #ffffff;
+  background: #000000;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
-  --bg: #090a09;
-  --bg2: #101210;
-  --bg3: #181a16;
-  --cyan: #d7ff3f;
-  --blue: #b7de2d;
-  --purple: #a7bd57;
-  --text: #f3f4ee;
-  --muted: #9a9d92;
-  --card: #151714;
-  --border: rgba(215, 255, 63, 0.12);
-  --border2: rgba(215, 255, 63, 0.24);
-  --accent-ink: #11130b;
+  --bg: #000000;
+  --bg2: #050505;
+  --bg3: #0a0a0a;
+  --cyan: #ffffff;
+  --blue: #a8a8a8;
+  --purple: #737373;
+  --text: #ffffff;
+  --muted: #858585;
+  --card: #0a0a0a;
+  --border: rgba(255, 255, 255, 0.12);
+  --border2: rgba(255, 255, 255, 0.24);
+  --accent-ink: #000000;
 }
 
 * {
@@ -57,10 +57,10 @@ button, a {
 
 ::-webkit-scrollbar { width: 5px; }
 ::-webkit-scrollbar-track { background: var(--bg); }
-::-webkit-scrollbar-thumb { background: #596629; border-radius: 4px; }
+::-webkit-scrollbar-thumb { background: #3a3a3a; border-radius: 4px; }
 
 .gradient-text {
-  background: linear-gradient(110deg, #f3f4ee 0%, var(--cyan) 95%);
+  background: linear-gradient(110deg, #ffffff 0%, #b8b8b8 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -103,14 +103,14 @@ button, a {
   align-items: center;
   justify-content: space-between;
   gap: 2rem;
-  background: rgba(9, 10, 9, 0.72);
+  background: rgba(0, 0, 0, 0.72);
   border-bottom: 1px solid transparent;
   backdrop-filter: blur(18px);
   transition: background 0.25s, border-color 0.25s;
 }
 
 .site-nav.is-scrolled {
-  background: rgba(9, 10, 9, 0.94);
+  background: rgba(0, 0, 0, 0.94);
   border-color: rgba(255, 255, 255, 0.07);
 }
 
@@ -133,7 +133,7 @@ button, a {
   padding: 0.35rem 0;
   background: none;
   border: 0;
-  color: #c3c5bc;
+  color: #a8a8a8;
   font-family: 'DM Mono', monospace;
   font-size: 0.7rem;
   letter-spacing: 0.04em;
@@ -194,7 +194,7 @@ button, a {
     left: 0;
     right: 0;
     padding: 1rem 1.4rem 1.3rem;
-    background: rgba(12, 13, 11, 0.98);
+    background: rgba(0, 0, 0, 0.98);
     border-bottom: 1px solid var(--border);
   }
   .nav-links.is-open { display: flex; flex-direction: column; align-items: stretch; gap: 0.25rem; }

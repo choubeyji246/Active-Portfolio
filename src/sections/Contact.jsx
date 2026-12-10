@@ -88,7 +88,7 @@ export default function Contact() {
                     color: 'var(--muted)', textDecoration: 'none', fontSize: '0.9rem',
                     padding: '0.6rem 0.75rem', borderRadius: 8, transition: 'all 0.2s',
                   }}
-                  onMouseEnter={e => { e.currentTarget.style.color = 'var(--cyan)'; e.currentTarget.style.background = 'rgba(215,255,63,0.05)' }}
+                  onMouseEnter={e => { e.currentTarget.style.color = 'var(--cyan)'; e.currentTarget.style.background = 'rgba(255,255,255,0.05)' }}
                   onMouseLeave={e => { e.currentTarget.style.color = 'var(--muted)'; e.currentTarget.style.background = 'transparent' }}
                 >
                   <span style={{
@@ -119,11 +119,11 @@ export default function Contact() {
               <button type="submit" disabled={status === 'sending'}
                 style={{
                   background: status === 'success'
-                    ? 'linear-gradient(135deg, #0f6e56, #085041)'
+                    ? 'linear-gradient(135deg, #ffffff, #8a8a8a)'
                     : status === 'error'
-                    ? 'linear-gradient(135deg, #a32d2d, #791f1f)'
+                    ? 'linear-gradient(135deg, #777777, #292929)'
                     : 'linear-gradient(135deg, var(--cyan), var(--blue))',
-                  color: '#fff', padding: '0.85rem 2rem', borderRadius: 8,
+                  color: 'var(--accent-ink)', padding: '0.85rem 2rem', borderRadius: 8,
                   fontWeight: 700, fontSize: '0.95rem', cursor: status === 'sending' ? 'not-allowed' : 'pointer',
                   border: 'none', transition: 'all 0.3s', alignSelf: 'flex-start',
                   fontFamily: 'Manrope, sans-serif', opacity: status === 'sending' ? 0.75 : 1,
@@ -159,12 +159,12 @@ function Field({ label, name, value, onChange, placeholder, type = 'text', texta
       {textarea
         ? <textarea name={name} value={value} onChange={onChange} placeholder={placeholder}
             style={{ ...base, resize: 'vertical', minHeight: 120 }}
-            onFocus={e => e.target.style.borderColor = 'rgba(215,255,63,0.4)'}
+            onFocus={e => e.target.style.borderColor = 'rgba(255,255,255,0.38)'}
             onBlur={e => e.target.style.borderColor = 'var(--border)'}
           />
         : <input name={name} value={value} onChange={onChange} placeholder={placeholder} type={type}
             style={base}
-            onFocus={e => e.target.style.borderColor = 'rgba(215,255,63,0.4)'}
+            onFocus={e => e.target.style.borderColor = 'rgba(255,255,255,0.38)'}
             onBlur={e => e.target.style.borderColor = 'var(--border)'}
           />
       }

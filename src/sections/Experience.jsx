@@ -47,7 +47,7 @@ function ExpItem({ exp, delay }) {
         background: 'var(--card)', border: '1px solid var(--border)',
         borderRadius: 14, padding: '1.75rem', transition: 'border-color 0.3s',
       }}
-        onMouseEnter={e => e.currentTarget.style.borderColor = 'rgba(215,255,63,0.25)'}
+        onMouseEnter={e => e.currentTarget.style.borderColor = 'rgba(255,255,255,0.28)'}
         onMouseLeave={e => e.currentTarget.style.borderColor = 'var(--border)'}
       >
         {/* Header */}
@@ -65,13 +65,13 @@ function ExpItem({ exp, delay }) {
           </div>
           <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', alignItems: 'center' }}>
             <span style={{
-              background: 'rgba(215,255,63,0.05)', border: '1px solid var(--border)',
+              background: 'rgba(255,255,255,0.05)', border: '1px solid var(--border)',
               padding: '0.25rem 0.75rem', borderRadius: 50,
               fontFamily: 'DM Mono, monospace', fontSize: '0.72rem', color: 'var(--muted)',
             }}>{exp.duration}</span>
             <span style={{
-              background: exp.type === 'Full-time' ? 'rgba(215,255,63,0.08)' : 'rgba(215,255,63,0.04)',
-              border: `1px solid ${exp.type === 'Full-time' ? 'rgba(215,255,63,0.2)' : 'rgba(215,255,63,0.12)'}`,
+              background: exp.type === 'Full-time' ? 'rgba(255,255,255,0.09)' : 'rgba(255,255,255,0.04)',
+              border: `1px solid ${exp.type === 'Full-time' ? 'rgba(255,255,255,0.22)' : 'rgba(255,255,255,0.12)'}`,
               padding: '0.2rem 0.65rem', borderRadius: 50,
               fontFamily: 'DM Mono, monospace', fontSize: '0.68rem',
               color: exp.type === 'Full-time' ? 'var(--cyan)' : 'var(--blue)',

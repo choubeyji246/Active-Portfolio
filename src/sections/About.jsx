@@ -46,7 +46,7 @@ export default function About() {
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginTop: '1.5rem' }}>
               {tags.map(t => (
                 <span key={t} style={{
-                  background: 'rgba(215,255,63,0.05)', border: '1px solid rgba(215,255,63,0.13)',
+                  background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.13)',
                   padding: '0.3rem 0.75rem', borderRadius: 6,
                   fontFamily: 'DM Mono, monospace', fontSize: '0.72rem', color: 'var(--cyan)', letterSpacing: '0.05em',
                 }}>{t}</span>
@@ -81,7 +81,7 @@ function StatCard({ num, label }) {
       borderRadius: 12, padding: '1.4rem',
       transition: 'border-color 0.3s, transform 0.3s',
     }}
-      onMouseEnter={e => { e.currentTarget.style.borderColor = 'rgba(215,255,63,0.3)'; e.currentTarget.style.transform = 'translateY(-3px)' }}
+      onMouseEnter={e => { e.currentTarget.style.borderColor = 'rgba(255,255,255,0.32)'; e.currentTarget.style.transform = 'translateY(-3px)' }}
       onMouseLeave={e => { e.currentTarget.style.borderColor = 'var(--border)'; e.currentTarget.style.transform = 'translateY(0)' }}
     >
       <div style={{

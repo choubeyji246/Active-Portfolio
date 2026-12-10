@@ -26,7 +26,7 @@ export default function Skills() {
               key={cat}
               onClick={() => setActive(cat)}
               style={{
-                background: active === cat ? 'rgba(215,255,63,0.08)' : 'transparent',
+                background: active === cat ? 'rgba(255,255,255,0.09)' : 'transparent',
                 border: `1px solid ${active === cat ? 'var(--cyan)' : 'var(--border)'}`,
                 color: active === cat ? 'var(--cyan)' : 'var(--muted)',
                 padding: '0.4rem 1rem', borderRadius: 6,
@@ -64,9 +64,9 @@ function SkillCard({ name, icon }) {
       textAlign: 'center', transition: 'all 0.3s', cursor: 'default',
     }}
       onMouseEnter={e => {
-        e.currentTarget.style.borderColor = 'rgba(215,255,63,0.4)'
+        e.currentTarget.style.borderColor = 'rgba(255,255,255,0.38)'
         e.currentTarget.style.transform = 'translateY(-5px)'
-        e.currentTarget.style.boxShadow = '0 12px 30px rgba(215,255,63,0.07)'
+        e.currentTarget.style.boxShadow = '0 12px 30px rgba(255,255,255,0.06)'
       }}
       onMouseLeave={e => {
         e.currentTarget.style.borderColor = 'var(--border)'
