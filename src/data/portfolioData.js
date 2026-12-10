@@ -84,7 +84,7 @@ export const projects = [
     tags: ['React.js', 'Node.js', 'FastAPI', 'MongoDB', 'OpenAI', 'Redis'],
     icon: '🔎',
     gradient: 'linear-gradient(135deg, #1a1a1a 0%, #070707 100%)',
-    live: 'https://13-201-119-37.sslip.io/',
+    live: 'https://devaudit-ai.netlify.app/',
     github: 'https://github.com/choubeyji246/Dev-Audit-AI',
   },
   {
