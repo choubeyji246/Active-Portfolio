@@ -74,12 +74,11 @@ export default function Contact() {
             opacity: 0, transform: 'translateY(30px)',
             transition: 'opacity 0.7s, transform 0.7s',
           }}>
-            <h3 style={{ fontFamily: 'Syne, sans-serif', fontSize: '1.4rem', fontWeight: 700, marginBottom: '1rem' }}>
-              Open to new opportunities
+            <h3 style={{ fontFamily: 'Space Grotesk, sans-serif', fontSize: '1.4rem', fontWeight: 700, marginBottom: '1rem' }}>
+              Available for select projects
             </h3>
             <p style={{ color: 'var(--muted)', fontSize: '0.92rem', lineHeight: 1.8, marginBottom: '2rem' }}>
-              Whether you have a role in mind, a project to discuss, or just want to connect — I'd love to hear from you.
-              My inbox is always open.
+              Have an AI workflow to improve, a product to build, or just want to connect? I’d love to hear what you’re working on.
             </p>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
               {socials.map(s => (
@@ -89,7 +88,7 @@ export default function Contact() {
                     color: 'var(--muted)', textDecoration: 'none', fontSize: '0.9rem',
                     padding: '0.6rem 0.75rem', borderRadius: 8, transition: 'all 0.2s',
                   }}
-                  onMouseEnter={e => { e.currentTarget.style.color = 'var(--cyan)'; e.currentTarget.style.background = 'rgba(0,229,255,0.05)' }}
+                  onMouseEnter={e => { e.currentTarget.style.color = 'var(--cyan)'; e.currentTarget.style.background = 'rgba(215,255,63,0.05)' }}
                   onMouseLeave={e => { e.currentTarget.style.color = 'var(--muted)'; e.currentTarget.style.background = 'transparent' }}
                 >
                   <span style={{
@@ -127,7 +126,7 @@ export default function Contact() {
                   color: '#fff', padding: '0.85rem 2rem', borderRadius: 8,
                   fontWeight: 700, fontSize: '0.95rem', cursor: status === 'sending' ? 'not-allowed' : 'pointer',
                   border: 'none', transition: 'all 0.3s', alignSelf: 'flex-start',
-                  fontFamily: 'DM Sans, sans-serif', opacity: status === 'sending' ? 0.75 : 1,
+                  fontFamily: 'Manrope, sans-serif', opacity: status === 'sending' ? 0.75 : 1,
                 }}
               >
                 {status === 'sending' ? 'Sending...' : status === 'success' ? '✓ Message Sent!' : status === 'error' ? '⚠ Fill required fields' : 'Send Message →'}
@@ -148,7 +147,7 @@ function Field({ label, name, value, onChange, placeholder, type = 'text', texta
   const base = {
     background: 'var(--card)', border: '1px solid var(--border)',
     borderRadius: 8, padding: '0.75rem 1rem', color: 'var(--text)',
-    fontFamily: 'DM Sans, sans-serif', fontSize: '0.9rem',
+    fontFamily: 'Manrope, sans-serif', fontSize: '0.9rem',
     outline: 'none', width: '100%', transition: 'border-color 0.2s',
   }
 
@@ -160,12 +159,12 @@ function Field({ label, name, value, onChange, placeholder, type = 'text', texta
       {textarea
         ? <textarea name={name} value={value} onChange={onChange} placeholder={placeholder}
             style={{ ...base, resize: 'vertical', minHeight: 120 }}
-            onFocus={e => e.target.style.borderColor = 'rgba(0,229,255,0.4)'}
+            onFocus={e => e.target.style.borderColor = 'rgba(215,255,63,0.4)'}
             onBlur={e => e.target.style.borderColor = 'var(--border)'}
           />
         : <input name={name} value={value} onChange={onChange} placeholder={placeholder} type={type}
             style={base}
-            onFocus={e => e.target.style.borderColor = 'rgba(0,229,255,0.4)'}
+            onFocus={e => e.target.style.borderColor = 'rgba(215,255,63,0.4)'}
             onBlur={e => e.target.style.borderColor = 'var(--border)'}
           />
       }

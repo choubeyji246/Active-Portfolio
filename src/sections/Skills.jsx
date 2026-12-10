@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { skills } from '../data/portfolioData'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
-const cats = ['all', 'frontend', 'backend', 'database', 'cloud', 'tools']
+const cats = ['all', 'languages', 'frontend', 'backend', 'database', 'cloud', 'ai', 'tools']
 
 export default function Skills() {
   const [active, setActive] = useState('all')
@@ -26,7 +26,7 @@ export default function Skills() {
               key={cat}
               onClick={() => setActive(cat)}
               style={{
-                background: active === cat ? 'rgba(0,229,255,0.08)' : 'transparent',
+                background: active === cat ? 'rgba(215,255,63,0.08)' : 'transparent',
                 border: `1px solid ${active === cat ? 'var(--cyan)' : 'var(--border)'}`,
                 color: active === cat ? 'var(--cyan)' : 'var(--muted)',
                 padding: '0.4rem 1rem', borderRadius: 6,
@@ -55,7 +55,7 @@ export default function Skills() {
   )
 }
 
-function SkillCard({ name, icon, level }) {
+function SkillCard({ name, icon }) {
   return (
     <div style={{
       background: 'var(--card)', border: '1px solid var(--border)',
@@ -64,9 +64,9 @@ function SkillCard({ name, icon, level }) {
       textAlign: 'center', transition: 'all 0.3s', cursor: 'default',
     }}
       onMouseEnter={e => {
-        e.currentTarget.style.borderColor = 'rgba(0,229,255,0.4)'
+        e.currentTarget.style.borderColor = 'rgba(215,255,63,0.4)'
         e.currentTarget.style.transform = 'translateY(-5px)'
-        e.currentTarget.style.boxShadow = '0 12px 30px rgba(0,229,255,0.07)'
+        e.currentTarget.style.boxShadow = '0 12px 30px rgba(215,255,63,0.07)'
       }}
       onMouseLeave={e => {
         e.currentTarget.style.borderColor = 'var(--border)'
@@ -76,12 +76,6 @@ function SkillCard({ name, icon, level }) {
     >
       <div style={{ fontSize: '1.85rem' }}>{icon}</div>
       <div style={{ fontSize: '0.82rem', fontWeight: 500, color: 'var(--text)' }}>{name}</div>
-      <div style={{ width: '100%', height: 3, background: 'rgba(255,255,255,0.06)', borderRadius: 2, overflow: 'hidden' }}>
-        <div style={{
-          height: '100%', borderRadius: 2, width: `${level}%`,
-          background: 'linear-gradient(90deg, var(--cyan), var(--blue))',
-        }} />
-      </div>
     </div>
   )
 }

@@ -19,71 +19,36 @@ export default function Navbar() {
   }
 
   return (
-    <nav style={{
-      position: 'fixed', top: 0, left: 0, right: 0, zIndex: 100,
-      padding: '1rem 2rem',
-      display: 'flex', alignItems: 'center', justifyContent: 'space-between',
-      background: scrolled ? 'rgba(5,8,16,0.95)' : 'rgba(5,8,16,0.7)',
-      backdropFilter: 'blur(16px)',
-      borderBottom: scrolled ? '1px solid var(--border)' : '1px solid transparent',
-      transition: 'all 0.3s',
-    }}>
-      <div
-        onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-        style={{
-          fontFamily: 'Syne, sans-serif', fontWeight: 800, fontSize: '1.3rem',
-          background: 'linear-gradient(135deg, var(--cyan), var(--blue))',
-          WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent',
-          backgroundClip: 'text', cursor: 'pointer',
-        }}
-      >AC.</div>
+    <nav className={`site-nav${scrolled ? ' is-scrolled' : ''}`}>
+      <button className="nav-brand" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} aria-label="Back to top">
+        AC<span>.</span>
+      </button>
 
-      {/* Desktop links */}
-      <ul style={{ display: 'flex', gap: '2rem', listStyle: 'none', margin: 0 }}
-        className="desktop-nav">
-        {links.map(l => (
-          <li key={l}>
-            <button onClick={() => scrollTo(l)}
-              style={{
-                background: 'none', border: 'none', cursor: 'pointer',
-                fontFamily: 'DM Mono, monospace', fontSize: '0.78rem',
-                color: 'var(--muted)', letterSpacing: '0.05em',
-                transition: 'color 0.3s',
-              }}
-              onMouseEnter={e => e.target.style.color = 'var(--cyan)'}
-              onMouseLeave={e => e.target.style.color = 'var(--muted)'}
-            >{l}</button>
+      <ul className={`nav-links${menuOpen ? ' is-open' : ''}`}>
+        {links.map(link => (
+          <li key={link}>
+            <button onClick={() => scrollTo(link)}>{link}</button>
           </li>
         ))}
+        <li className="mobile-resume">
+          <a href={ankitResume} download="Ankit_Choubey_Resume.pdf">Download resume ↗</a>
+        </li>
       </ul>
 
-      <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'center' }}>
-        <a href={ankitResume} download="Ankit_Choubey_Resume.pdf"
-          style={{
-            background: 'transparent', border: '1px solid var(--border2)',
-            color: 'var(--text)', padding: '0.4rem 1rem', borderRadius: '6px',
-            fontSize: '0.78rem', cursor: 'pointer', fontFamily: 'DM Mono, monospace',
-            letterSpacing: '0.05em', textDecoration: 'none', transition: 'all 0.2s',
-          }}
-          onMouseEnter={e => { e.target.style.borderColor = 'var(--cyan)'; e.target.style.color = 'var(--cyan)' }}
-          onMouseLeave={e => { e.target.style.borderColor = 'var(--border2)'; e.target.style.color = 'var(--text)' }}
-        >Resume ↓</a>
-
-        <button onClick={() => scrollTo('Contact')}
-          style={{
-            background: 'linear-gradient(135deg, var(--cyan), var(--blue))',
-            color: '#050810', padding: '0.45rem 1.1rem', borderRadius: '6px',
-            fontSize: '0.78rem', fontWeight: 600, cursor: 'pointer', border: 'none',
-            fontFamily: 'DM Mono, monospace', letterSpacing: '0.05em', transition: 'opacity 0.2s',
-          }}
-          onMouseEnter={e => e.target.style.opacity = '0.85'}
-          onMouseLeave={e => e.target.style.opacity = '1'}
-        >Let's Talk</button>
+      <div className="nav-actions">
+        <a className="nav-resume" href={ankitResume} download="Ankit_Choubey_Resume.pdf">Resume <span>↗</span></a>
+        <button className="nav-contact" onClick={() => scrollTo('Contact')}>Let's talk <span>↗</span></button>
       </div>
 
-      <style>{`
-        @media(max-width: 768px) { .desktop-nav { display: none !important; } }
-      `}</style>
+      <button
+        className={`nav-toggle${menuOpen ? ' is-open' : ''}`}
+        onClick={() => setMenuOpen(open => !open)}
+        aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+        aria-expanded={menuOpen}
+      >
+        <span />
+        <span />
+      </button>
     </nav>
   )
 }

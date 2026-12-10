@@ -45,7 +45,7 @@ function ServiceCard({ service: s, delay }) {
       }}
     >
       <div style={{ fontSize: '2rem', marginBottom: '0.75rem' }}>{s.icon}</div>
-      <h3 style={{ fontFamily: 'Syne, sans-serif', fontSize: '1rem', fontWeight: 700, marginBottom: '0.5rem', color: 'var(--text)' }}>
+      <h3 style={{ fontFamily: 'Space Grotesk, sans-serif', fontSize: '1rem', fontWeight: 700, marginBottom: '0.5rem', color: 'var(--text)' }}>
         {s.title}
       </h3>
       <p style={{ fontSize: '0.82rem', color: 'var(--muted)', lineHeight: 1.7 }}>{s.desc}</p>

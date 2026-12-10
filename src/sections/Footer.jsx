@@ -11,12 +11,12 @@ export default function Footer() {
       }}>
         <div>
           <div style={{
-            fontFamily: 'Syne, sans-serif', fontWeight: 800, fontSize: '1.1rem',
+            fontFamily: 'Space Grotesk, sans-serif', fontWeight: 800, fontSize: '1.1rem',
             background: 'linear-gradient(135deg, var(--cyan), var(--blue))',
             WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text',
           }}>Ankit Choubey</div>
           <div style={{ fontSize: '0.78rem', color: 'var(--muted)', fontFamily: 'DM Mono, monospace', marginTop: '0.2rem' }}>
-            Full Stack Developer · Building what matters
+            Full Stack & AI Developer · Building useful things
           </div>
         </div>
 

@@ -3,11 +3,10 @@ import ankitPhoto from '../assets/ankit.jpg'
 import ankitResume from '../assets/ankit_resume.pdf'
 
 const roles = [
-  'Full Stack Developer',
-  'Frontend Engineer',
-  'React Specialist',
+  'AI Application Developer',
+  'Full Stack Engineer',
+  'LLM & RAG Builder',
   'Backend Developer',
-  'GenAI Integrator',
 ]
 
 export default function Hero() {
@@ -39,14 +38,14 @@ export default function Hero() {
         <div style={{
           position: 'absolute', inset: 0,
           backgroundImage: `
-            linear-gradient(rgba(0,229,255,0.03) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(0,229,255,0.03) 1px, transparent 1px)
+            linear-gradient(rgba(215,255,63,0.025) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(215,255,63,0.025) 1px, transparent 1px)
           `,
           backgroundSize: '50px 50px',
         }} />
       </div>
 
-      <div style={{
+      <div className="hero-layout" style={{
         maxWidth: 1100, margin: '0 auto', width: '100%',
         display: 'grid', gridTemplateColumns: '1fr auto',
         gap: '4rem', alignItems: 'center', position: 'relative', zIndex: 1,
@@ -56,7 +55,7 @@ export default function Hero() {
           {/* Badge */}
           <div style={{
             display: 'inline-flex', alignItems: 'center', gap: '0.5rem',
-            background: 'rgba(0,229,255,0.08)', border: '1px solid rgba(0,229,255,0.2)',
+            background: 'rgba(215,255,63,0.06)', border: '1px solid rgba(215,255,63,0.2)',
             padding: '0.35rem 0.9rem', borderRadius: 50,
             fontFamily: 'DM Mono, monospace', fontSize: '0.72rem',
             color: 'var(--cyan)', letterSpacing: '0.1em', marginBottom: '1.5rem',
@@ -65,23 +64,23 @@ export default function Hero() {
               width: 6, height: 6, background: 'var(--cyan)', borderRadius: '50%',
               animation: 'pulse-dot 2s infinite',
             }} />
-            Available for opportunities
+            Independent AI developer · Available for select projects
           </div>
 
           {/* Name */}
           <h1 style={{
-            fontFamily: 'Syne, sans-serif', fontSize: 'clamp(2.8rem, 6vw, 4.8rem)',
-            fontWeight: 800, lineHeight: 1.05, marginBottom: '0.5rem',
+            fontFamily: 'Space Grotesk, sans-serif', fontSize: 'clamp(3.2rem, 8vw, 7.4rem)',
+            fontWeight: 700, letterSpacing: '-0.075em', lineHeight: 0.94, marginBottom: '1rem',
           }}>
-            <span style={{ color: 'var(--muted)', fontWeight: 400, fontSize: '0.6em' }}>Hi, I'm </span>
+            <span className="hero-hello">Hi, I’m</span>
             <br />
-            <span className="gradient-text">Ankit Choubey</span>
+            <span className="gradient-text">Ankit<br className="hero-name-break" /> Choubey</span>
           </h1>
 
           {/* Typewriter */}
           <div style={{
-            fontFamily: 'DM Mono, monospace', fontSize: '1.05rem',
-            color: 'var(--cyan)', marginBottom: '1.25rem', letterSpacing: '0.05em',
+            fontFamily: 'DM Mono, monospace', fontSize: '0.84rem',
+            color: 'var(--cyan)', marginBottom: '1.25rem', letterSpacing: '0.02em',
             minHeight: '1.5rem',
           }}>
             <span className="animate-blink">{typed}</span>
@@ -92,9 +91,9 @@ export default function Hero() {
             color: 'var(--muted)', fontSize: '1rem', maxWidth: 520,
             lineHeight: 1.8, marginBottom: '2.5rem',
           }}>
-            Full Stack Developer crafting high-performance web applications with{' '}
-            <strong style={{ color: 'var(--text)' }}>React, Node.js, Spring Boot</strong>{' '}
-            and GenAI integrations. I build products that scale.
+            Full Stack and AI Developer building enterprise applications and LLM-powered systems with{' '}
+            <strong style={{ color: 'var(--text)' }}>React, Node.js, FastAPI, and AWS</strong>.
+            From RAG assistants to document automation, I turn complex workflows into useful products.
           </p>
 
           {/* CTAs */}
@@ -103,9 +102,9 @@ export default function Hero() {
               onClick={() => document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' })}
               style={{
                 background: 'linear-gradient(135deg, var(--cyan), var(--blue))',
-                color: '#050810', padding: '0.8rem 1.8rem', borderRadius: 8,
+                color: 'var(--accent-ink)', padding: '0.8rem 1.8rem', borderRadius: 4,
                 fontWeight: 700, fontSize: '0.95rem', cursor: 'pointer', border: 'none',
-                fontFamily: 'DM Sans, sans-serif', transition: 'all 0.2s',
+                fontFamily: 'Manrope, sans-serif', transition: 'all 0.2s',
               }}
               onMouseEnter={e => { e.target.style.transform = 'translateY(-2px)'; e.target.style.opacity = '0.9' }}
               onMouseLeave={e => { e.target.style.transform = 'translateY(0)'; e.target.style.opacity = '1' }}
@@ -116,7 +115,7 @@ export default function Hero() {
                 background: 'transparent', color: 'var(--text)',
                 padding: '0.8rem 1.8rem', borderRadius: 8,
                 fontWeight: 500, fontSize: '0.95rem', cursor: 'pointer',
-                border: '1px solid var(--border2)', fontFamily: 'DM Sans, sans-serif',
+                border: '1px solid var(--border2)', fontFamily: 'Manrope, sans-serif',
                 transition: 'all 0.2s', textDecoration: 'none', display: 'inline-block',
               }}
               onMouseEnter={e => { e.target.style.borderColor = 'var(--cyan)'; e.target.style.color = 'var(--cyan)' }}
@@ -129,7 +128,7 @@ export default function Hero() {
                 background: 'transparent', color: 'var(--muted)',
                 padding: '0.8rem 1.8rem', borderRadius: 8,
                 fontWeight: 500, fontSize: '0.95rem', cursor: 'pointer',
-                border: '1px solid var(--border)', fontFamily: 'DM Sans, sans-serif',
+                border: '1px solid var(--border)', fontFamily: 'Manrope, sans-serif',
                 transition: 'all 0.2s',
               }}
               onMouseEnter={e => { e.target.style.color = 'var(--text)' }}
@@ -138,19 +137,19 @@ export default function Hero() {
           </div>
 
           {/* Stats */}
-          <div style={{
+          <div className="hero-stats" style={{
             display: 'flex', gap: '2.5rem', paddingTop: '2rem',
             borderTop: '1px solid var(--border)', flexWrap: 'wrap',
           }}>
             {[
-              { num: '2+', label: 'Years Exp.' },
-              { num: '15+', label: 'Projects Built' },
-              { num: '20+', label: 'Technologies' },
-              { num: '8.32', label: 'CGPA (B.Tech)' },
+              { num: '25%', label: 'Faster delivery' },
+              { num: '35%', label: 'Faster load time' },
+              { num: '20%', label: 'Fewer prod. bugs' },
+              { num: 'AI', label: 'Products in progress' },
             ].map(s => (
               <div key={s.label}>
                 <div style={{
-                  fontFamily: 'Syne, sans-serif', fontSize: '1.6rem', fontWeight: 800,
+                  fontFamily: 'Space Grotesk, sans-serif', fontSize: '1.6rem', fontWeight: 800,
                   background: 'linear-gradient(135deg, var(--cyan), var(--blue))',
                   WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text',
                 }}>{s.num}</div>
@@ -161,18 +160,17 @@ export default function Hero() {
         </div>
 
         {/* Right — Photo */}
-        <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
+        <div className="hero-photo-wrap" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
           <div style={{ position: 'relative', width: 280, height: 330 }} className="animate-float">
-            {/* Glow ring */}
             <div style={{
-              position: 'absolute', inset: -3,
-              background: 'linear-gradient(135deg, var(--cyan), var(--blue), var(--purple))',
-              borderRadius: 22, zIndex: 0, opacity: 0.8,
+              position: 'absolute', inset: 9,
+              border: '1px solid var(--cyan)',
+              borderRadius: 4, zIndex: 0, opacity: 0.65,
             }} />
             {/* Inner frame */}
             <div style={{
-              position: 'absolute', inset: 3, borderRadius: 20, overflow: 'hidden',
-              zIndex: 1, background: '#0d1425',
+              position: 'absolute', inset: 0, borderRadius: 4, overflow: 'hidden',
+              zIndex: 1, background: '#181a16',
             }}>
               <img
                 src={ankitPhoto}
@@ -184,19 +182,19 @@ export default function Hero() {
             <div style={{
               position: 'absolute', bottom: -18, left: '50%', transform: 'translateX(-50%)',
               background: 'var(--bg3)', border: '1px solid var(--border)',
-              padding: '0.45rem 1.1rem', borderRadius: 50,
+              padding: '0.45rem 1.1rem', borderRadius: 4,
               fontFamily: 'DM Mono, monospace', fontSize: '0.7rem',
               color: 'var(--cyan)', whiteSpace: 'nowrap', zIndex: 2,
-            }}>💼 Software Dev @ Ncompass</div>
+            }}>✳ Independent AI Developer</div>
           </div>
         </div>
       </div>
 
-      {/* Mobile: hide photo */}
       <style>{`
         @media(max-width: 768px) {
           #home > div { grid-template-columns: 1fr !important; }
-          #home > div > div:last-child { display: none; }
+          #home .hero-photo-wrap { justify-content: flex-start !important; margin-top: 1rem; }
+          #home .hero-photo-wrap > div { width: 210px !important; height: 245px !important; }
         }
       `}</style>
     </section>
